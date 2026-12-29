@@ -183,10 +183,42 @@ button { cursor: pointer; }
 .toast svg { color: #4d9b5a; }
 @keyframes toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
+@media (min-width: 651px) {
+  .dashboard-topline { max-width: 1280px; margin-bottom: 32px; }
+  .ledger-card { width: min(100%, 1280px); min-height: 470px; padding: 4px 24px 28px; }
+  .tabs { height: 30px; top: -30px; }
+  .tab { width: 128px; height: 30px; font-size: 12px; }
+  .entry-form { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 16px; margin: 6px 0 38px; }
+  .date-field input { font-size: 12px; }
+  .entry-inputs { grid-template-columns: minmax(180px, 1.35fr) minmax(150px, .9fr) 92px; }
+  .entry-inputs input, .entry-inputs select { height: 44px; font-size: 12px; }
+  .entry-actions .button { min-width: 108px; min-height: 44px; font-size: 12px; }
+  .ledger-content { grid-template-columns: minmax(0, 1fr) 260px; gap: 28px; }
+  .entries-table { font-size: 12px; }
+  .entries-table thead { height: 40px; }
+  .entries-table th { font-size: 11px; }
+  .entries-table td { height: 38px; font-size: 12px; }
+  .entries-table td:nth-child(4) { font-size: 11px; }
+  .entries-table .blank-row td { height: 38px; }
+  .summary-panel { min-height: 188px; }
+  .summary-panel h2 { height: 40px; font-size: 12px; }
+  .summary-panel li { padding: 11px 16px; font-size: 11px; }
+  .report-content { width: min(100%, 1120px); }
+  .report-card { padding: 20px 26px; }
+  .report-card h2 { font-size: 13px; }
+  .category-stat, .category-stat strong { font-size: 11px; }
+  .category-symbol { width: 44px; height: 44px; }
+  .chart { height: 280px; }
+  .chart-bar { width: 24px; }
+  .chart-value, .chart-label { font-size: 9px; }
+}
+
 @media (min-width: 1200px) {
   .workspace { padding-left: max(7vw, 90px); padding-right: max(7vw, 90px); }
-  .ledger-card { padding-left: 22px; padding-right: 22px; }
-  .ledger-content { grid-template-columns: minmax(0, 1fr) 220px; }
+  .ledger-card { padding-left: 26px; padding-right: 26px; }
+  .ledger-content { grid-template-columns: minmax(0, 1fr) 280px; }
+  .report-content { width: min(100%, 1180px); }
+  .chart { height: 300px; }
 }
 
 @media (max-width: 900px) {
